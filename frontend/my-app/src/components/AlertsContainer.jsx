@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React,{ useEffect, useState } from 'react';
 import AlertsList from './AlertsContainer';
 import axios from 'axios';
 

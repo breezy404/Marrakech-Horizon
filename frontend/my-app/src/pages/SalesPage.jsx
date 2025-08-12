@@ -13,9 +13,11 @@ function SalesPage() {
     setError(null);
     try {
       const res = await api.get('/ventes');
+      console.log('Données reçues pour les ventes:', res.data); // Debug
       setSales(res.data);
-    } catch {
-      setError('Failed to load sales');
+    } catch (err) {
+      console.error('Erreur lors du chargement des ventes:', err);
+      setError(`Erreur: ${err.response?.data?.message || err.message || 'Failed to load sales'}`);
     } finally {
       setLoading(false);
     }

@@ -4,7 +4,9 @@
   "main": "server.js",
   "scripts": {
     "dev": "nodemon server.js",
-    "start": "node server.js"
+    "start": "node server.js",
+    "create-temp-user": "node scripts/createTempUser.js",
+    "remove-temp-user": "node scripts/removeTempUser.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
